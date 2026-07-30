@@ -8,7 +8,9 @@
   padding: 0;
 }
 
-html, body, #root {
+html,
+body,
+#root {
   background-color: #0C0C0C;
   font-family: 'Kanit', sans-serif;
   color: #D7E2EA;
@@ -25,13 +27,16 @@ html, body, #root {
 ::-webkit-scrollbar {
   width: 8px;
 }
+
 ::-webkit-scrollbar-track {
   background: #0C0C0C;
 }
+
 ::-webkit-scrollbar-thumb {
   background: #262626;
   border-radius: 4px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
   background: #3a3a3a;
 }

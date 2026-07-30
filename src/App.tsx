@@ -27,7 +27,7 @@ export const App: React.FC = () => {
       <MarqueeSection />
       <AboutSection onContactClick={handleContactClick} />
       <ServicesSection />
-      
+
       {/* Testimonials Section - Matching Image 3 */}
       <TestimonialsSection />
 
